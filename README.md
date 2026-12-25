@@ -6,7 +6,7 @@
 
 A Claude Code skill that argues with your idea until it becomes something real.
 
-[sinaida.eu](https://sinaida.eu/) · [@sin.ai.da](https://www.instagram.com/sin.ai.da/)
+[sinaida.eu](https://sinaida.eu/) · [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 
 ---
 
@@ -101,7 +101,7 @@ published at [sinaida.eu](https://sinaida.eu/). The business‑case framework is
 
 ---
 
-[sinaida.eu](https://sinaida.eu/) · [@sin.ai.da](https://www.instagram.com/sin.ai.da/)
+[sinaida.eu](https://sinaida.eu/) · [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 
 This repo is a production mirror.
 
